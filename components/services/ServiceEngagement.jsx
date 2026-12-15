@@ -3,7 +3,7 @@ import { engagementData } from "@/constants/processData"
 const ServiceEngagement = () => {
     return (
         <div className="py-zintra-12 bg-zintra-surface">
-            <div className="max-w-7xl mx-auto">
+            <div className="max-w-6xl mx-auto">
                 <div className="mb-zintra-5">
                     <p className="flex items-center gap-2.5 uppercase font-semibold text-xs">
                         <span className="inline-flex justify-center items-center bg-zintra-primary w-2 h-2 rounded-full" />

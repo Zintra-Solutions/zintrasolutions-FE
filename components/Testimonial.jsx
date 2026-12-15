@@ -1,8 +1,10 @@
 "use client"
 
 import Image from "next/image"
+import { usePathname } from "next/navigation"
 
 const Testimonial = () => {
+    const pathname = usePathname()
     const testimonials = [
         {
             quote:
@@ -32,12 +34,31 @@ const Testimonial = () => {
 
     return (
         <section className="py-zintra-13 bg-white overflow-hidden">
-            <div className="max-w-7xl mx-auto px-zintra-7">
-                <span className="inline-flex items-center border border-zintra-primary text-zintra-primary text-body-sm px-zintra-5 py-zintra-2 rounded-full">
-                    Testimonials
-                </span>
-                <h2 className="text-h1 font-bold mt-zintra-5">Hear from our clients</h2>
-            </div>
+
+            {pathname === "/" && (
+                <div className="max-w-6xl mx-auto px-zintra-7">
+                    <span className="inline-flex items-center border border-zintra-primary text-zintra-primary text-body-sm px-zintra-5 py-zintra-2 rounded-zintra-5">
+                        Testimonials
+                    </span>
+                    <h2 className="text-h1 font-bold mt-zintra-5">Hear from our clients</h2>
+                </div>
+
+            )}
+
+            {pathname === "/services" && (
+                <div className="max-w-6xl mx-auto px-zintra-7">
+                    <div className="mb-zintra-5">
+                        <p className="flex items-center gap-2.5 uppercase font-semibold text-xs">
+                            <span className="inline-flex justify-center items-center bg-zintra-primary w-2 h-2 rounded-full" />
+                            what our client have to say
+                        </p>
+                    </div>
+
+                    <div className="flex items-center mb-zintra-9">
+                        <h1 className="font-extrabold text-h1 flex-1">Hear from our clients</h1>
+                    </div>
+                </div>
+            )}
 
             <div className="relative mt-zintra-9">
                 <div className="carousel flex w-max gap-zintra-7 px-zintra-7 hover:[animation-play-state:paused]">

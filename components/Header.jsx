@@ -5,8 +5,6 @@ import Link from "next/link"
 import Button from "./ui/Button"
 import { usePathname } from "next/navigation"
 
-
-
 const Header = () => {
     const pathname = usePathname()
 
@@ -24,8 +22,8 @@ const Header = () => {
     }))
 
     return (
-        <main className=" text-zintra-ink border-b border-zintra-ink/5">
-            <header className="max-w-7xl mx-auto flex justify-between items-center py-zintra-7 ">
+        <header className="sticky top-0 z-50 bg-zintra-primary-on/90 backdrop-blur-md text-zintra-ink border-b border-zintra-ink/5">
+            <div className="max-w-6xl mx-auto flex justify-between items-center py-zintra-7">
                 <div>
                     <Link href="/">
                         <Image src="/images/nav-img.png" alt="Logo" width={100} height={36} />
@@ -50,14 +48,14 @@ const Header = () => {
                     </nav>
 
                     <nav>
-                        <Button iconRight="/images/nav-arrow.svg" type="ctaSecondary" size="iconOnly" >
+                        <Button iconRight="/images/nav-arrow.svg" type="ctaSecondary" size="iconOnly">
                             Book a call
                         </Button>
-
                     </nav>
                 </div>
-            </header>
-        </main>
+            </div>
+        </header>
     )
 }
+
 export default Header

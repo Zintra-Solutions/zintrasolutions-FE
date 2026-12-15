@@ -31,9 +31,9 @@ const LatestInsights = () => {
     ]
 
     return (
-        <section id="insights" className="bg-white mt-zintra-14">
-            <div className="max-w-7xl mx-auto px-zintra-7">
-                <span className="inline-flex items-center border border-zintra-primary text-zintra-primary text-body-sm px-zintra-5 py-zintra-2 rounded-full">
+        <section id="insights" className="bg-white mb-zintra-14">
+            <div className="max-w-6xl mx-auto px-zintra-7">
+                <span className="inline-flex items-center border border-zintra-primary text-zintra-primary text-body-sm px-zintra-5 py-zintra-2 rounded-zintra-5">
                     Latest Insights
                 </span>
                 <h2 className="text-h1 font-bold mt-zintra-5">From our blog</h2>

@@ -5,6 +5,7 @@ import ServiceEngagement from "@/components/services/ServiceEngagement"
 import ServiceFaq from "@/components/services/ServiceFaq"
 import ServiceHero from "@/components/services/ServiceHero"
 import ServiceList from "@/components/services/ServiceList"
+import Testimonial from "@/components/Testimonial"
 
 
 
@@ -14,6 +15,7 @@ const ServicesPage = () => {
       <ServiceHero />
       <ServiceList />
       <ServiceClarity />
+      <Testimonial/>
       <ServiceEngagement />
       <ServiceFaq />
       <FinalCTA/>

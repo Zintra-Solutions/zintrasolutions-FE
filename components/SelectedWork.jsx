@@ -14,9 +14,9 @@ const SelectedWork = () => {
     return (
         <section id="work" className="relative pt-zintra-13 bg-zintra-surface-tint overflow-hidden">
 
-            <div className="relative max-w-7xl mx-auto px-zintra-7">
+            <div className="relative max-w-6xl mx-auto px-zintra-7">
 
-                <span className="inline-flex items-center border border-zintra-primary text-zintra-primary text-body-sm px-zintra-5 py-zintra-2 mb-zintra-6 rounded-full">
+                <span className="inline-flex items-center border border-zintra-primary text-zintra-primary text-body-sm px-zintra-5 py-zintra-2 mb-zintra-6 rounded-zintra-5">
                     Selected work
                 </span>
 

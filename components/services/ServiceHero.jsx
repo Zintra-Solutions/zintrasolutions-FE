@@ -5,8 +5,8 @@ import Button from "../ui/Button"
 const ServiceHero = () => {
   return (
     <section className="bg-zintra-primary-on">
-      <div className="max-w-7xl mx-auto py-zintra-11">
-        <span className="inline-flex items-center border border-zintra-primary text-zintra-primary text-body-sm px-zintra-5 py-zintra-2  rounded-full">
+      <div className="max-w-6xl mx-auto py-zintra-11">
+        <span className="inline-flex items-center border border-zintra-primary text-zintra-primary text-body-sm px-zintra-5 py-zintra-2 rounded-zintra-5">
           Our Services
         </span>
 

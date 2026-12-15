@@ -10,13 +10,13 @@ const ButtonSample = () => {
             <Button>
                 Book a call
             </Button>
-            <Button type="secondary" label="Book a call">
-                Book a call
+            <Button type="secondary" label="">
+                Learn more
             </Button>
-            <Button type="outline" label="Book a call">
-                Book a call
+            <Button type="outline" label="">
+                See all
             </Button>
-            <Button type="ghost" label="Book a call">
+            <Button type="ghost" label="Login">
                 Book a call
             </Button>
             <Button type="brand" label="Book a call">

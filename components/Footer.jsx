@@ -17,10 +17,10 @@ const Footer = () => {
 
     return (
         <footer className="bg-zintra-ink text-white pt-zintra-13 pb-zintra-7 border-t border-white/10">
-            <div className="max-w-7xl mx-auto px-zintra-7">
+            <div className="max-w-6xl mx-auto px-zintra-7">
                 <div className="flex flex-wrap justify-between gap-zintra-10">
                     <div className="max-w-xs">
-                        <Image src="/images/nav-img.png" alt="Zintra Solutions" width={140} height={50} />
+                        <Image src="/images/footer-logo.png" alt="Zintra Solutions" width={140} height={50} />
                         <p className="text-body-base text-white/70 mt-zintra-5">
                             A tech solutions company for teams that measure design in outcomes.
                         </p>
@@ -67,10 +67,10 @@ const Footer = () => {
                 <div className="border-t border-white/10 mt-zintra-11 pt-zintra-7 flex flex-wrap justify-between gap-zintra-4 text-body-sm text-white/60">
                     <p>&copy; 2026 Zintra Solutions Ltd. All rights reserved.</p>
                     <div className="flex gap-zintra-7">
-                        <Link href="#" className="hover:text-white">
+                        <Link href="#" className="text-white text-xs">
                             Privacy
                         </Link>
-                        <Link href="#" className="hover:text-white">
+                        <Link href="#" className="text-white text-xs">
                             Terms
                         </Link>
                     </div>
