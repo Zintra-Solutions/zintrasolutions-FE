@@ -705,3 +705,37 @@
     transform: translateX(-50%);
 
 }
+
+@keyframes zintra-hero-orbit {
+    from {
+        transform: translate(-50%, -50%) rotate(var(--start-angle)) translateX(var(--orbit-radius)) rotate(calc(-1 * var(--start-angle)));
+    }
+
+    to {
+        transform: translate(-50%, -50%) rotate(calc(var(--start-angle) + 360deg)) translateX(var(--orbit-radius)) rotate(calc(-1 * (var(--start-angle) + 360deg)));
+    }
+}
+
+.hero-orbit-card {
+    --orbit-radius: 165px;
+    animation: zintra-hero-orbit 48s linear infinite;
+    will-change: transform;
+}
+
+@media (min-width: 640px) {
+    .hero-orbit-card {
+        --orbit-radius: 245px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .hero-orbit-card {
+        --orbit-radius: 330px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-orbit-card {
+        animation-play-state: paused;
+    }
+}

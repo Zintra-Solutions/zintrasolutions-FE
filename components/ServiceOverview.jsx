@@ -1,9 +1,8 @@
-"use client"
-
+import Link from "next/link"
 import ArrowRightSmallIcon from "@/components/icons/ArrowRightSmallIcon"
 import Button from "./ui/Button"
 
-const Insights = () => {
+const ServiceOverview = () => {
     const capabilities = [
         {
             number: "01",
@@ -20,41 +19,59 @@ const Insights = () => {
             title: "Branding",
             description: "Identity systems, voice and guidelines that hold together everywhere your product shows up",
         },
-    ]  
-
+    ]
 
     return (
-        <section id="services" className="bg-white py-zintra-13">
-            <div className="max-w-6xl mx-auto px-zintra-7">
-                <span className="inline-flex items-center border border-zintra-primary text-zintra-primary text-body-sm px-zintra-5 py-zintra-2 rounded-zintra-5">
+        <section id="services" className="bg-zintra-primary-on py-zintra-10 sm:py-zintra-12 lg:py-zintra-13">
+            <div className="max-w-6xl mx-auto px-zintra-5 sm:px-zintra-7">
+                <span className="inline-flex items-center border border-zintra-primary/40 text-zintra-primary text-body-sm font-medium px-zintra-4 py-zintra-2 rounded-zintra-4">
                     Services we offer
                 </span>
 
-                <div className="flex items-center justify-between gap-zintra-6 mt-zintra-5">
-                    <h2 className="text-h1 font-bold">What we can do for you</h2>
-                    <Button iconRight="/images/nav-arrow.svg" type="ctaSecondary" size="iconOnly" >
-                        Learn More
-                    </Button>
-                </div>
+                <div className="grid grid-cols-1 sm:grid-cols-[1fr_auto] items-center gap-y-zintra-6 sm:gap-x-zintra-6 mt-zintra-5">
+                    <h2 className="row-start-1 col-start-1 text-h3 sm:text-h2 lg:text-h1 font-bold tracking-tight text-zintra-ink">
+                        What we can do for you
+                    </h2>
 
-                <div className="relative mt-zintra-9 border-t border-zintra-ink/10" >
-                    {capabilities.map((item) => (
-                        <div
-                            key={item.number}
-                            className="relative z-10 flex flex-wrap items-center py-zintra-10 border-b border-zintra-ink/10 gap-zintra-6 cursor-pointer transition-all duration-700 ease-out"
+                    <div className="row-start-3 sm:row-start-1 sm:col-start-2 sm:justify-self-end shrink-0">
+                        <Button
+                            href="/services"
+                            iconRight="/images/nav-arrow.svg"
+                            type="ctaSecondary"
+                            size="iconOnly"
+                            className="bg-zintra-secondary-tint/40 sm:bg-transparent"
                         >
-                            <span className="text-body-base text-zintra-ink-muted w-8">{item.number}</span>
-                            <h3 className="text-h4 font-bold w-full sm:w-64 shrink-0">{item.title}</h3>
-                            <p className="text-body-base text-zintra-ink-muted flex-1 sm:text-center">
-                                {item.description}
-                            </p>
-                            <ArrowRightSmallIcon className="w-4 h-4 text-zintra-primary shrink-0" />
-                        </div>
-                    ))}
+                            Learn More
+                        </Button>
+                    </div>
 
+                    <div className="row-start-2 col-span-full mt-zintra-2 sm:mt-zintra-4 border-t border-zintra-ink/10">
+                        {capabilities.map((item) => (
+                            <Link
+                                key={item.number}
+                                href="/services"
+                                className="group grid grid-cols-[auto_1fr_auto] md:grid-cols-[48px_220px_1fr_auto] items-center gap-x-zintra-4 sm:gap-x-zintra-6 gap-y-zintra-2 py-zintra-6 sm:py-zintra-8 lg:py-zintra-10 px-zintra-2 -mx-zintra-2 rounded-zintra-4 border-b border-zintra-ink/10 hover:bg-zintra-surface-tint/70 transition-colors duration-200"
+                            >
+                                <span className="text-body-sm sm:text-body-base text-zintra-ink-muted">
+                                    {item.number}
+                                </span>
+
+                                <h3 className="text-h5 sm:text-h4 font-bold text-zintra-ink group-hover:text-zintra-primary transition-colors">
+                                    {item.title}
+                                </h3>
+
+                                <p className="col-start-2 col-span-1 md:col-auto text-body-sm sm:text-body-base text-zintra-ink-muted">
+                                    {item.description}
+                                </p>
+
+                                <ArrowRightSmallIcon className="row-start-1 row-span-2 col-start-3 md:row-auto md:col-auto self-center w-4 h-4 text-zintra-primary shrink-0 transition-transform duration-200 group-hover:translate-x-1" />
+                            </Link>
+                        ))}
+                    </div>
                 </div>
             </div>
         </section>
     )
 }
-export default Insights
+
+export default ServiceOverview

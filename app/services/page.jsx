@@ -7,19 +7,18 @@ import ServiceHero from "@/components/services/ServiceHero"
 import ServiceList from "@/components/services/ServiceList"
 import Testimonial from "@/components/Testimonial"
 
-
-
 const ServicesPage = () => {
   return (
-    <main className="min-h-screen">
+    <div className="min-h-screen">
       <ServiceHero />
       <ServiceList />
       <ServiceClarity />
-      <Testimonial/>
+      <Testimonial />
       <ServiceEngagement />
       <ServiceFaq />
-      <FinalCTA/>
-    </main>
+      <FinalCTA />
+    </div>
   )
 }
+
 export default ServicesPage

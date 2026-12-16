@@ -1,4 +1,9 @@
-
+export const workCategories = [
+    "All work",
+    "Product design",
+    "Web development",
+    "Branding",
+];
 
 export const projectsData = [
     {

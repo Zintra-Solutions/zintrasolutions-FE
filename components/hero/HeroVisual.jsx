@@ -1,103 +1,170 @@
-import Image from "next/image";
-import Link from "next/link";
-import HeroGrowthCard from "./HeroGrowthCard";
-import HeroAuraCard from "./HeroAuraCard";
+// import Image from "next/image";
 
+// const orbitCards = [
+//     {
+//         id: "client-rating",
+//         src: "/images/heroTopleft.png",
+//         alt: "5 star client rating",
+//         width: 210,
+//         height: 115,
+//         startAngle: "-135deg",
+//         sizeClass: "w-24 sm:w-32 lg:w-37.5",
+//     },
+//     {
+//         id: "engagement",
+//         src: "/images/heroBottomleft.png",
+//         alt: "40% increased engagement",
+//         width: 210,
+//         height: 100,
+//         startAngle: "-165deg",
+//         sizeClass: "w-28 sm:w-40 lg:w-[210px]",
+//     },
+//     {
+//         id: "projects-shipped",
+//         src: "/images/heroTopRight.png",
+//         alt: "12 projects shipped this quarter",
+//         width: 210,
+//         height: 115,
+//         startAngle: "-45deg",
+//         sizeClass: "w-28 sm:w-36 lg:w-[210px]",
+//     },
+//     {
+//         id: "fintech-dashboard",
+//         src: "/images/heroButtomRight.png",
+//         alt: "Fintech dashboard live analytics +18.4%",
+//         width: 300,
+//         height: 115,
+//         startAngle: "-12deg",
+//         sizeClass: "w-32 sm:w-48 lg:w-[270px]",
+//     },
+// ];
+
+// const HeroVisual = () => {
+//     return (
+//         <div className="relative z-10 mt-zintra-11 sm:mt-zintra-13 lg:mt-zintra-14 flex justify-center items-end">
+//             {/* Concentric Rings Background */}
+//             <div className="absolute inset-0 pointer-events-none flex justify-center items-end overflow-visible">
+//                 <Image
+//                     width={850}
+//                     height={850}
+//                     src="/images/Ellipses.png"
+//                     alt=""
+//                     aria-hidden="true"
+//                     className="w-[380px] sm:w-[620px] lg:w-[850px] h-auto max-w-none translate-y-1/3 z-0"
+//                 />
+//             </div>
+
+//             {/* Center Phone + Orbiting Metric Cards */}
+//             <div className="relative z-10 w-[260px] sm:w-[370px] lg:w-[460px] flex items-end justify-center">
+//                 <Image
+//                     src="/images/phone.png"
+//                     alt="Zintra product performance dashboard"
+//                     width={460}
+//                     height={360}
+//                     priority
+//                     className="relative z-10 block w-full h-auto"
+//                 />
+
+//                 {/* Orbit Origin Anchored Near Phone Base */}
+//                 <div
+//                     aria-hidden="true"
+//                     className="pointer-events-none absolute left-1/2 bottom-2 z-20"
+//                 >
+//                     {orbitCards.map((card) => (
+//                         <div
+//                             key={card.id}
+//                             style={{ "--start-angle": card.startAngle }}
+//                             className={`hero-orbit-card absolute left-0 top-0 ${card.sizeClass}`}
+//                         >
+//                             <Image
+//                                 src={card.src}
+//                                 alt={card.alt}
+//                                 width={card.width}
+//                                 height={card.height}
+//                                 priority
+//                                 className="w-full h-auto drop-shadow-md"
+//                             />
+//                         </div>
+//                     ))}
+//                 </div>
+//             </div>
+//         </div>
+//     );
+// };
+
+// export default HeroVisual;
+
+
+import Image from "next/image";
 
 const HeroVisual = () => {
     return (
-        <section className="relative mt-zintra-13 flex justify-center items-center">
-            {/* Background */}
-            <div className="absolute inset-0  pointer-events-none">
-                {/* <div className="bg-gradient absolute inset-x-0 top-20 h-[150%] rounded-t-full" /> */}
+        <div className="relative mt-zintra-9 sm:mt-zintra-11 lg:mt-zintra-13 flex justify-center items-center">
+            {/* Concentric Ellipses Background */}
+            <div className="absolute inset-0 pointer-events-none flex justify-center">
                 <Image
-                 width={850}
-                 height={850}
-                 src="/images/Ellipses.png"
-                    alt="Hero background"
-                    className="absolute flex justify-center items-center -top-12 left-0 right-0 mx-auto  z-0"
+                    width={850}
+                    height={850}
+                    src="/images/Ellipses.png"
+                    alt=""
+                    aria-hidden="true"
+                    className="w-105 sm:w-170 lg:w-212.5 h-auto max-w-none -mt-6 sm:-mt-10 lg:-mt-12 z-0"
                 />
             </div>
 
-            {/* Main visual */}
-            <div className="relative z-10 flex items-center justify-center">
+            {/* Main Phone + Corner Badges */}
+            <div className="relative z-10 w-70 sm:w-95 lg:w-115 flex items-center justify-center">
                 <Image
                     src="/images/phone.png"
-                    alt="Hero phone"
+                    alt="Zintra product showcase"
                     width={460}
                     height={360}
+                    priority
+                    className="w-full h-auto"
                 />
 
-                {/* <HeroGrowthCard /> */}
-
-                {/* <div className="absolute right-130 -top-15 w-37.5 h-31.75 p-2.5 ">
-                    
-                </div> */}
-
+                {/* Top-Left Card */}
                 <Image
                     src="/images/heroTopleft.png"
                     alt=""
+                    aria-hidden="true"
                     width={210}
-                    height={115}                   
-                    className="absolute right-120 top-0 w-37.5 h-31.75"
+                    height={115}
                     priority
+                    className="absolute -left-6 -top-4 sm:-left-16 sm:-top-6 lg:left-auto lg:right-120 lg:top-0 w-24 sm:w-32 lg:w-37.5 h-auto"
                 />
 
-                {/* <HeroAuraCard /> */}
+                {/* Bottom-Left Card */}
                 <Image
                     src="/images/heroBottomleft.png"
+                    alt=""
+                    aria-hidden="true"
                     width={210}
                     height={100}
-                    alt="hero bottle"
-                    className="absolute -left-70 top-35"
+                    className="absolute -left-7 bottom-2 sm:-left-20 sm:bottom-6 lg:-left-70 lg:top-35 lg:bottom-auto w-28 sm:w-40 lg:w-52.5 h-auto"
                 />
 
-                {/* <div className="absolute left-90 -top-4 border w-max h-max bg-zintra-secondary-focus p-zintra-6 inline-flex items-center justify-center rounded-zintra-5 gap-zintra-6 text-zintra-ink shadow-zintra">
-
-                    <div>
-                        <h4 className="font-bold text-2xl leading-6 tracking-[-0.345px] ">10 <span className="text-sm">items</span></h4>
-                        <p className="text-sm font-medium leading-6">Sold this week</p>
-                    </div>
-                    <Image src="/images/hero-bottle.png" width={40} height={60} alt="hero bottle" className="aspect-2/3" />
-                </div> */}
-
+                {/* Top-Right Card */}
                 <Image
-                    src={"/images/heroTopRight.png"}
+                    src="/images/heroTopRight.png"
+                    alt=""
+                    aria-hidden="true"
                     width={210}
                     height={115}
-                    alt="hero top right"
-                    className="absolute left-140 -top-4"
+                    className="absolute -right-6 -top-5 sm:-right-16 sm:-top-6 lg:right-auto lg:left-140 lg:-top-4 w-28 sm:w-36 lg:w-52.5 h-auto"
                 />
+
+                {/* Bottom-Right Card */}
                 <Image
-                    src={"/images/heroButtomRight.png"}
+                    src="/images/heroButtomRight.png"
+                    alt=""
+                    aria-hidden="true"
                     width={300}
                     height={115}
-                    alt="hero top right"
-                    className="absolute -right-85 top-40"
+                    className="absolute -right-7 -bottom-3 sm:-right-24 sm:bottom-4 lg:-right-85 lg:top-40 lg:bottom-auto w-32 sm:w-48 lg:w-75 h-auto"
                 />
-
-                {/* <div className="absolute -right-90 top-50 -translate-y-1/2 bg-zintra-card w-37.5 h-max px-1 pt-1 pb-6 rounded-zintra-5 shadow-zintra">
-                    <div className="rounded-zintra-4 overflow-hidden">
-                        <Image src="/images/hero-girl.png" alt="hero girl" width="150" height="60" className="w-full" object-cover="true" />
-                    </div>
-                    <div className="px-2 mt-zintra-4">
-                        <div className="pb-zintra-1">
-                            <p className="text-zintra-primary font-bold text-[6px] ">Engineering <span className="text-zintra-ink-muted"> &middot; June 2026</span></p>
-                        </div>
-                        <div className="inline-flex justify-between items-center self-stretch gap-2  w-full ">
-                            <h4 className="text-[6px] font-semibold">The case for boring infrastructure on marketing sites</h4>
-                            <Link className="text-[4px] w-full  inline-flex items-center gap-zintra-4 font-semibold" href="#" >
-                                Read more
-                                <span className="bg-zintra-secondary w-5 h-5 rounded-full flex justify-center items-center">
-                                    <Image src="/images/nav-arrow.svg" width={5} height={5} alt="nav-arrow" />
-                                </span>
-                            </Link>
-                        </div>
-                    </div>
-                </div> */}
-
             </div>
-        </section>
+        </div>
     );
 };
 
