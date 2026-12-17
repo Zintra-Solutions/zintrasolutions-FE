@@ -17,14 +17,14 @@ const WorkHero = () => {
                     </div>
 
                     <div className="lg:flex-1 max-w-md lg:max-w-none">
-                        <p className="text-body-sm sm:text-body-base text-zintra-ink-tint">
-                            A selection of the brands, platforms and products we&apos;ve brought to life. Thoughtful design. Considered technology.
+                        <p className="text-body-sm sm:text-body-base text-zintra-ink-tint mb-zintra-6">
+                            A look at the brands, websites and digital products we help bring to life. Thoughtful design. Considered technology.
                         </p>
 
-                        <div className="w-full h-px bg-zintra-ink/10 my-zintra-5" />
+                        {/* <div className="w-full h-px bg-zintra-ink/10 my-zintra-5" /> */}
 
-                        <p className="text-body-sm font-medium text-zintra-ink-muted">
-                            Real outcomes for real businesses.
+                        <p className="text-xs font-medium text-zintra-ink-muted">
+                            PRODUCT DESIGN /  DEVELOPMENT  /  BRANDING
                         </p>
                     </div>
                 </div>

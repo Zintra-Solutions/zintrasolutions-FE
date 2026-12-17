@@ -12,7 +12,7 @@ export const expertiseData = [
             "Design systems"
         ],
         goodFitFor: "Apps, platforms and digital products.",
-        imagePlaceholder: "/images/services/Product.png"
+        imagePlaceholder: "/images/services/product.webp"
     },
     {
         id: "02",
@@ -25,7 +25,7 @@ export const expertiseData = [
             "Launch & handover"
         ],
         goodFitFor: "Businesses, organizations and startups.",
-        imagePlaceholder: "/images/services/First.png"
+        imagePlaceholder: "/images/services/web.webp"
     },
     {
         id: "03",
@@ -38,7 +38,7 @@ export const expertiseData = [
             "Brand guidelines"
         ],
         goodFitFor: "New businesses and brands ready to evolve.",
-        imagePlaceholder: "/images/services/Brand.png"
+        imagePlaceholder: "/images/services/brand.webp"
     },
     {
         id: "04",
@@ -51,6 +51,6 @@ export const expertiseData = [
             "Brand assets"
         ],
         goodFitFor: "Teams that need a consistent visual presence.",
-        imagePlaceholder: "/images/services/Graphic.png"
+        imagePlaceholder: "/images/services/graphics.webp"
     }
 ];

@@ -36,8 +36,8 @@ const buttonVariants = tv({
             md: { base: "text-[14px] px-zintra-7 py-zintra-5" },
             sm: { base: "text-[14px] px-zintra-6 py-zintra-4" },
             xs: { base: "text-[12px] px-zintra-4 py-zintra-3" },
-            cta: { base: "pl-zintra-7 pr-zintra-7 py-zintra-3 gap-zintra-4" },
-            iconOnly: { base: "pl-zintra-7 pr-zintra-7 py-zintra-3 gap-zintra-4" },
+            cta: { base: "pl-zintra-7  py-zintra-3 gap-zintra-4" },
+            iconOnly: { base: "pl-zintra-7  py-zintra-3 gap-zintra-4" },
         },
     },
     defaultVariants: {

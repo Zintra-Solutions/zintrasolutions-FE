@@ -7,7 +7,7 @@ const ServiceCard = ({ expertise }) => {
     const { id, title, description, whatYouGet, goodFitFor, imagePlaceholder } = expertise
 
     return (
-        <article className="flex flex-col justify-between bg-zintra-primary-on px-zintra-5 sm:px-zintra-7 pt-zintra-5 sm:pt-zintra-7 pb-zintra-7 sm:pb-zintra-8 rounded-[20px] border border-zintra-border/60">
+        <article className="flex flex-col justify-between bg-zintra-primary-on px-zintra-5 sm:px-zintra-7 pt-zintra-5 sm:pt-zintra-7 pb-zintra-7 sm:pb-zintra-8 rounded-[20px] ">
             <div>
                 <div className="relative w-full aspect-16/10 overflow-hidden mb-zintra-6 rounded-zintra-5">
                     <Image

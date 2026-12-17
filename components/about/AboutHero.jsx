@@ -3,8 +3,8 @@ import Button from "../ui/Button"
 const AboutHero = () => {
     const chartBars = [
         { height: "h-7", active: false },
+        { height: "h-12", active: false },
         { height: "h-9", active: false },
-        { height: "h-11", active: false },
         { height: "h-13", active: false },
         { height: "h-16", active: true },
         { height: "h-20", active: true },
@@ -20,8 +20,8 @@ const AboutHero = () => {
                 {/* Split Header */}
                 <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-zintra-6 lg:gap-zintra-10 mt-zintra-6 sm:mt-zintra-8">
                     <div className="lg:flex-2">
-                        <h1 className="font-extrabold text-h1 sm:text-display-2 lg:text-display-1 tracking-tight text-zintra-ink">
-                            Built by people who{" "}
+                        <h1 className="font-extrabold text-h2 sm:text-display-2 lg:text-display-2 tracking-tight text-zintra-ink">
+                            Built by people who{" "} <br/>
                             <span className="text-zintra-primary">
                                 care about the outcome
                             </span>
@@ -40,14 +40,14 @@ const AboutHero = () => {
                                 type="ctaPrimary"
                                 size="iconOnly"
                             >
-                                Work with us
+                                Let&apos;s talk
                             </Button>
 
                             <a
                                 href="#team"
                                 className="text-body-sm font-medium text-zintra-ink-tint hover:text-zintra-primary transition-colors whitespace-nowrap"
                             >
-                                Meet the team &darr;
+                                Read our story &darr;
                             </a>
                         </div>
                     </div>
@@ -59,6 +59,10 @@ const AboutHero = () => {
                     <div className="relative overflow-hidden md:col-span-2 lg:col-span-6 bg-zintra-primary text-zintra-primary-on rounded-zintra-6 p-zintra-6 sm:p-zintra-8 flex flex-col justify-between min-h-68">
                         <div
                             aria-hidden="true"
+                            className="pointer-events-none absolute -right-18 -bottom-18 w-70 h-70 rounded-full border border-white/15"
+                        />
+                        <div
+                            aria-hidden="true"
                             className="pointer-events-none absolute -right-14 -bottom-14 w-56 h-56 rounded-full border border-white/15"
                         />
                         <div
@@ -67,7 +71,7 @@ const AboutHero = () => {
                         />
 
                         <p className="text-eyebrow uppercase tracking-wider text-white/70 font-semibold">
-                            Zintra Studio
+                            HOW WE THINK
                         </p>
 
                         <h2 className="text-h2 sm:text-h1 font-extrabold leading-tight my-zintra-6">
@@ -78,13 +82,13 @@ const AboutHero = () => {
 
                         <div className="relative z-10 flex flex-wrap items-center gap-zintra-2">
                             <span className="px-zintra-4 py-zintra-1 rounded-full text-caption font-medium bg-white/15 text-white">
-                                Design
+                                One team
                             </span>
                             <span className="px-zintra-4 py-zintra-1 rounded-full text-caption font-medium bg-white/15 text-white">
-                                Build
+                                One brief
                             </span>
                             <span className="px-zintra-4 py-zintra-1 rounded-full text-caption font-semibold bg-zintra-secondary text-zintra-secondary-on">
-                                Brand
+                                Measurable growth
                             </span>
                         </div>
                     </div>
@@ -92,51 +96,50 @@ const AboutHero = () => {
                     {/* Card 2: Design Review UI Card */}
                     <div className="lg:col-span-3 bg-zintra-secondary-tint rounded-zintra-6 p-zintra-6 flex flex-col justify-between min-h-68">
                         <p className="text-eyebrow uppercase tracking-wider text-zintra-ink-muted font-semibold mb-zintra-4">
-                            Collaboration
+                            FROM FIRST IDEA
                         </p>
 
                         <div className="bg-zintra-primary-on rounded-zintra-5 p-zintra-4 shadow-xs border border-zintra-border/60">
                             <div className="flex items-center justify-between gap-2 mb-zintra-3">
                                 <span className="text-caption font-bold text-zintra-ink">
-                                    Design Review
+                                    Project brief
                                 </span>
-                                <span className="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-zintra-success-tint text-zintra-success-hover">
-                                    Approved
+                                <span className="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-zintra-primary-tint text-zintra-primary">
+                                    Discovery
                                 </span>
                             </div>
 
                             <div className="space-y-2 mb-zintra-4">
-                                <div className="h-2 w-full rounded-full bg-zintra-surface" />
-                                <div className="h-2 w-3/4 rounded-full bg-zintra-surface" />
+                                <div className="h-2 w-full rounded-full bg-zintra-deep-tint mt-4" />
+                                <div className="h-2 w-3/4 rounded-full bg-zintra-deep-tint my-4" />
+                                <div className="h-2 w-full rounded-full bg-zintra-deep-tint mb-4" />
                             </div>
 
-                            <div className="flex items-center justify-between pt-zintra-2 border-t border-zintra-border/50">
-                                <div className="flex -space-x-1.5">
+                            <div className="flex items-center justify-between pt-zintra-4">
+                                <div className="flex space-x-2">
                                     <span className="w-5 h-5 rounded-full bg-zintra-primary ring-2 ring-white" />
                                     <span className="w-5 h-5 rounded-full bg-zintra-success ring-2 ring-white" />
                                     <span className="w-5 h-5 rounded-full bg-zintra-secondary ring-2 ring-white" />
                                 </div>
-                                <span className="text-[11px] font-medium text-zintra-ink-muted">
-                                    Sprint 02
-                                </span>
+                               
                             </div>
                         </div>
 
                         <p className="text-body-sm font-semibold text-zintra-ink mt-zintra-5">
-                            A shared direction from day one.
+                            A shared brief before a single pixel.
                         </p>
                     </div>
 
                     {/* Card 3: Monthly Performance Chart Card */}
                     <div className="lg:col-span-3 bg-zintra-primary-tint rounded-zintra-6 p-zintra-6 flex flex-col justify-between min-h-68">
                         <p className="text-eyebrow uppercase tracking-wider text-zintra-ink-muted font-semibold mb-zintra-4">
-                            Outcomes
+                           From first idea
                         </p>
 
                         <div className="bg-zintra-primary-on rounded-zintra-5 p-zintra-4 shadow-xs border border-zintra-border/60">
                             <div className="flex items-center justify-between mb-zintra-4">
                                 <span className="text-caption font-bold text-zintra-ink">
-                                    Monthly Performance
+                                    Product performance
                                 </span>
                                 <span className="text-[11px] font-bold text-zintra-primary">
                                     +84%
@@ -157,7 +160,7 @@ const AboutHero = () => {
                         </div>
 
                         <p className="text-body-sm font-semibold text-zintra-ink mt-zintra-5">
-                            Built to move the numbers that matter.
+                            Launches judged by the numbers they move.
                         </p>
                     </div>
                 </div>

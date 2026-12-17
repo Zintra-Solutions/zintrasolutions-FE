@@ -27,9 +27,9 @@ const WorkFilterBar = ({
                             role="tab"
                             aria-selected={isActive}
                             onClick={() => onSelectCategory(category)}
-                            className={`inline-flex items-center gap-zintra-3 px-zintra-5 py-zintra-3 rounded-full text-body-sm font-medium transition-all duration-200 ${isActive
+                            className={`inline-flex items-center gap-zintra-3 px-zintra-6 py-zintra-4 rounded-full text-body-sm font-medium transition-all duration-200 ${isActive
                                     ? "bg-zintra-ink text-zintra-ink-on shadow-xs"
-                                    : "bg-zintra-primary-on text-zintra-ink-tint border border-zintra-border hover:border-zintra-ink/30 hover:text-zintra-ink"
+                                : "bg-zintra-primary-on text-[#68707D] border border-[#EEF0F4] hover:border-zintra-ink/10 hover:text-zintra-ink"
                                 }`}
                         >
                             <span>{category}</span>

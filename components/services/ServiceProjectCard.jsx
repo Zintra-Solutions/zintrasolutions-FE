@@ -36,7 +36,7 @@ const ServiceProjectCard = ({ project }) => {
                     <Link
                         href={link}
                         aria-label={`View ${title} project`}
-                        className="hidden sm:inline-flex items-center justify-center px-3 py-1 rounded-full border border-zintra-border text-zintra-ink hover:bg-zintra-ink hover:text-zintra-primary-on hover:border-zintra-ink shrink-0 transition-colors"
+                        className="hidden sm:inline-flex items-center justify-center px-3 py-3 rounded-full border border-[#EEF0F4] text-zintra-ink hover:bg-zintra-ink hover:text-zintra-primary-on hover:border-zintra-ink shrink-0 transition-colors"
                     >
                         <ArrowUpRight size={14} aria-hidden="true" />
                     </Link>
@@ -50,7 +50,7 @@ const ServiceProjectCard = ({ project }) => {
                     {visibleTags.map((tag, index) => (
                         <span
                             key={index}
-                            className="bg-zintra-primary-on text-zintra-ink-tint border border-zintra-border/70 text-[12px] sm:text-[13px] px-zintra-4 py-zintra-1.5 rounded-full"
+                            className="bg-zintra-primary-on text-[#68707D] border border-zintra-primary-tint text-[12px] sm:text-[13px] px-zintra-4 py-zintra-2 rounded-full"
                         >
                             {tag}
                         </span>

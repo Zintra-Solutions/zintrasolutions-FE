@@ -35,7 +35,7 @@ const ServiceHero = () => {
           </div>
         </div>
 
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-zintra-3 pt-zintra-6 mt-zintra-8 border-t border-zintra-ink/10 text-body-sm text-zintra-ink-muted">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-zintra-3 pt-zintra-6 mt-zintra-6 text-body-sm text-zintra-ink-muted">
           <p>A new brand. A better website. A product worth using.</p>
           <a
             href="#expertise"

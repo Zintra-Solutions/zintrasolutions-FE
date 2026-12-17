@@ -115,7 +115,7 @@ const HeroVisual = () => {
             {/* Main Phone + Corner Badges */}
             <div className="relative z-10 w-70 sm:w-95 lg:w-115 flex items-center justify-center">
                 <Image
-                    src="/images/phone.png"
+                    src="/images/phone.webp"
                     alt="Zintra product showcase"
                     width={460}
                     height={360}
@@ -125,7 +125,7 @@ const HeroVisual = () => {
 
                 {/* Top-Left Card */}
                 <Image
-                    src="/images/heroTopleft.png"
+                    src="/images/leftUp.webp"
                     alt=""
                     aria-hidden="true"
                     width={210}
@@ -136,7 +136,7 @@ const HeroVisual = () => {
 
                 {/* Bottom-Left Card */}
                 <Image
-                    src="/images/heroBottomleft.png"
+                    src="/images/leftDown.webp"
                     alt=""
                     aria-hidden="true"
                     width={210}
@@ -146,7 +146,7 @@ const HeroVisual = () => {
 
                 {/* Top-Right Card */}
                 <Image
-                    src="/images/heroTopRight.png"
+                    src="/images/rightUp.webp"
                     alt=""
                     aria-hidden="true"
                     width={210}
@@ -156,7 +156,7 @@ const HeroVisual = () => {
 
                 {/* Bottom-Right Card */}
                 <Image
-                    src="/images/heroButtomRight.png"
+                    src="/images/rightDown.webp"
                     alt=""
                     aria-hidden="true"
                     width={300}
