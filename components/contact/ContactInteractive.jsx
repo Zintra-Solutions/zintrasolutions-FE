@@ -41,7 +41,7 @@ const ContactInteractive = () => {
                     <ContactHeader onSwitchToCall={() => setActiveTab("call")} />
 
                     {/* 2nd on Mobile, Right Column on Desktop */}
-                    <div className="lg:col-span-7 lg:col-start-6 lg:row-start-1 lg:row-span-2 w-full bg-zintra-primary-on rounded-zintra-7 border border-zintra-border/70 shadow-sm p-zintra-5 sm:p-zintra-8">
+                    <div className="lg:col-span-7 lg:col-start-6 lg:row-start-1 lg:row-span-2 w-full bg-zintra-primary-on rounded-zintra-7  shadow-sm p-zintra-5 sm:p-zintra-8">
                         {/* Segmented Tab Toggle */}
                         <div
                             role="tablist"
@@ -53,7 +53,7 @@ const ContactInteractive = () => {
                                 role="tab"
                                 aria-selected={activeTab === "enquiry"}
                                 onClick={() => setActiveTab("enquiry")}
-                                className={`py-zintra-2.5 px-zintra-4 rounded-full text-body-sm font-medium transition-all ${activeTab === "enquiry"
+                                className={`py-zintra-3 px-zintra-4 rounded-full text-body-sm font-medium transition-all ${activeTab === "enquiry"
                                     ? "bg-zintra-primary-on text-zintra-ink font-semibold shadow-xs"
                                     : "text-zintra-ink-tint hover:text-zintra-ink"
                                     }`}
@@ -66,7 +66,7 @@ const ContactInteractive = () => {
                                 role="tab"
                                 aria-selected={activeTab === "call"}
                                 onClick={() => setActiveTab("call")}
-                                className={`py-zintra-2.5 px-zintra-4 rounded-full text-body-sm font-medium transition-all ${activeTab === "call"
+                                className={`py-zintra-3 px-zintra-4 rounded-full text-body-sm font-medium transition-all ${activeTab === "call"
                                     ? "bg-zintra-primary-on text-zintra-ink font-semibold shadow-xs"
                                     : "text-zintra-ink-tint hover:text-zintra-ink"
                                     }`}

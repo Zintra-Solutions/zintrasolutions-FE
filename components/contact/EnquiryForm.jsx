@@ -11,7 +11,7 @@ import {
 import Button from "../ui/Button"
 
 const pillClass = (isSelected) =>
-    `px-zintra-5 sm:px-zintra-6 py-zintra-2.5 rounded-full text-body-sm font-medium transition-all duration-150 ${isSelected
+    `px-zintra-5 sm:px-zintra-6 py-zintra-3 rounded-full text-body-sm font-medium transition-all duration-150 ${isSelected
         ? "bg-zintra-ink text-zintra-ink-on shadow-xs"
         : "bg-zintra-primary-on text-zintra-ink border border-zintra-ink/25 hover:border-zintra-ink"
     }`
@@ -38,7 +38,7 @@ const EnquiryForm = ({
                         Pick all that apply
                     </span>
                 </div>
-                <div className="flex flex-wrap gap-zintra-2.5">
+                <div className="flex flex-wrap gap-zintra-3">
                     {serviceOptions.map((service) => (
                         <button
                             key={service}
@@ -59,7 +59,7 @@ const EnquiryForm = ({
                     <span className="text-zintra-primary mr-1.5">02</span>
                     Where are you starting from?
                 </p>
-                <div className="flex flex-wrap gap-zintra-2.5">
+                <div className="flex flex-wrap gap-zintra-3">
                     {startingPointOptions.map((option) => (
                         <button
                             key={option}
@@ -80,7 +80,7 @@ const EnquiryForm = ({
                     <span className="text-zintra-primary mr-1.5">03</span>
                     Rough budget
                 </p>
-                <div className="flex flex-wrap gap-zintra-2.5">
+                <div className="flex flex-wrap gap-zintra-3">
                     {budgetOptions.map((option) => (
                         <button
                             key={option}
@@ -101,7 +101,7 @@ const EnquiryForm = ({
                     <span className="text-zintra-primary mr-1.5">04</span>
                     Ideal Timeline
                 </p>
-                <div className="flex flex-wrap gap-zintra-2.5">
+                <div className="flex flex-wrap gap-zintra-3">
                     {timelineOptions.map((option) => (
                         <button
                             key={option}
