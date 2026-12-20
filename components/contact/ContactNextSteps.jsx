@@ -23,7 +23,7 @@ const ContactNextSteps = () => {
                     <h2 className="font-extrabold text-h3 sm:text-h2 lg:text-h1 tracking-tight text-zintra-ink">
                         What happens next.
                     </h2>
-                    <p className="text-body-base sm:text-body-lg text-zintra-ink-muted lg:max-w-md">
+                    <p className="text-body-base sm:text-body-base text-zintra-ink-muted lg:max-w-md">
                         No sales funnel, no pressure. Three simple steps from first message to a clear plan.
                     </p>
                 </div>
@@ -36,7 +36,7 @@ const ContactNextSteps = () => {
                         return (
                             <article
                                 key={step.id}
-                                className="bg-zintra-primary-on rounded-zintra-6 p-zintra-6 sm:p-zintra-8 border border-zintra-border/60 flex flex-col justify-between"
+                                className="bg-zintra-primary-on rounded-zintra-6 p-zintra-6 sm:px-zintra-9 sm:pt-zintra-9 sm:pb-zintra-12  flex flex-col justify-between border border-zintra-primary-muted/20 hover:border-zintra-ink/20 transition-colors"
                             >
                                 <div className="flex items-center justify-between gap-3 mb-zintra-6">
                                     <span className="text-caption font-bold text-zintra-primary">
@@ -50,7 +50,7 @@ const ContactNextSteps = () => {
                                 </div>
 
                                 <div>
-                                    <h3 className="text-h4 font-bold text-zintra-ink mb-zintra-3">
+                                    <h3 className="text-h5 font-semibold text-zintra-ink mb-zintra-6">
                                         {step.title}
                                     </h3>
                                     <p className="text-body-sm sm:text-body-base text-zintra-ink-muted">

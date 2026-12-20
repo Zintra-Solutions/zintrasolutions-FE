@@ -28,7 +28,7 @@ const ThankYouHero = () => {
                 <div className="absolute w-125 h-125 sm:w-195 sm:h-195 lg:w-260 lg:h-260 rounded-full border border-zintra-primary/6" />
             </div>
 
-            <div className="relative z-10 max-w-6xl mx-auto px-zintra-5 sm:px-zintra-7 py-zintra-10 sm:py-zintra-12 lg:py-zintra-13">
+            <div className="relative z-10 max-w-6xl mx-auto px-zintra-5 sm:px-zintra-7 py-zintra-10 sm:py-zintra-11 lg:py-zintra-11">
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-x-zintra-10 lg:gap-x-zintra-12 gap-y-zintra-7 items-center">
                     {/* Top-Left Block: Badge, Checkmark, Headline, Copy & Email Pill */}
                     <div className="lg:col-span-6 lg:col-start-1 lg:row-start-1 flex flex-col items-start">
@@ -43,15 +43,19 @@ const ThankYouHero = () => {
                             </span>
                             <span
                                 aria-hidden="true"
-                                className="absolute -top-1.5 -right-3 w-3 h-1 rounded-full bg-zintra-primary -rotate-35"
+                                className="absolute -top-1.5 -right-3 w-1.5 h-1.5 rounded-full bg-zintra-primary-muted -rotate-35"
                             />
                             <span
                                 aria-hidden="true"
-                                className="absolute top-3 -right-4 w-2.5 h-1 rounded-full bg-zintra-primary rotate-12"
+                                className="absolute top-4 -right-6 w-4 h-1 rounded-full bg-zintra-primary -rotate-12"
                             />
                             <span
                                 aria-hidden="true"
-                                className="absolute -bottom-1 -right-2.5 w-2 h-1 rounded-full bg-zintra-primary-muted rotate-45"
+                                className="absolute top-10 -right-4 w-1.5 h-1.5 rounded-full bg-zintra-primary rotate-18"
+                            />
+                            <span
+                                aria-hidden="true"
+                                className="absolute -bottom-1 -right-2.5 w-3 h-1 rounded-full bg-zintra-primary-muted rotate-45"
                             />
                         </div>
 
@@ -87,9 +91,9 @@ const ThankYouHero = () => {
 
                     {/* Right Column (2nd on Mobile): Tilted Enquiry Receipt Card */}
                     <div className="lg:col-span-6 lg:col-start-7 lg:row-start-1 lg:row-span-2 w-full flex justify-center lg:justify-end">
-                        <div className="w-full max-w-lg bg-zintra-primary-on rounded-zintra-6 border border-zintra-border/80 shadow-lg p-zintra-6 sm:p-zintra-8 rotate-[1.75deg] hover:rotate-0 transition-transform duration-300">
+                        <div className="w-full max-w-lg bg-zintra-primary-on rounded-zintra-6 shadow-lg p-zintra-6 sm:p-zintra-8 rotate-[1.75deg] hover:rotate-0 transition-transform duration-300">
                             {/* Receipt Header */}
-                            <div className="flex items-start justify-between gap-4 pb-zintra-5 border-b border-zintra-border/60">
+                            <div className="flex items-start justify-between gap-4 pb-zintra-8 ">
                                 <div>
                                     <p className="text-[11px] uppercase tracking-wider font-semibold text-zintra-ink-muted">
                                         Your enquiry
@@ -109,7 +113,7 @@ const ThankYouHero = () => {
                             </div>
 
                             {/* Services Row */}
-                            <div className="divide-y divide-zintra-border/60 text-body-sm">
+                            <div className="divide-y divide-zintra-border/60 text-body-sm ">
                                 <div className="py-zintra-4 flex items-center justify-between gap-4">
                                     <span className="text-zintra-ink-muted shrink-0">
                                         Services
@@ -130,7 +134,7 @@ const ThankYouHero = () => {
                                 {summaryRows.map((row) => (
                                     <div
                                         key={row.label}
-                                        className="py-zintra-4 flex items-center justify-between gap-4"
+                                        className="py-zintra-6 flex items-center justify-between gap-4"
                                     >
                                         <span className="text-zintra-ink-muted shrink-0">
                                             {row.label}

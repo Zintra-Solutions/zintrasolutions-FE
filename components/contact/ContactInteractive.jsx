@@ -3,10 +3,10 @@
 import { CheckCircle2 } from "lucide-react"
 import { useContactForm } from "@/hooks/useContactForm"
 import ContactHeader from "./ContactHeader"
-import ContactExtras from "./ContactExtras"
 import EnquiryForm from "./EnquiryForm"
 import BookCallForm from "./BookCallForm"
 import Button from "../ui/Button"
+import ContactInfo from "./ContactInfo"
 
 const ContactInteractive = () => {
     const {
@@ -120,8 +120,8 @@ const ContactInteractive = () => {
                         )}
                     </div>
 
-                    {/* 3rd on Mobile, Bottom-Left on Desktop */}
-                    <ContactExtras />
+                    {/* 3rd on Mobile, Bottom-Left on Desktop */} 
+                    <ContactInfo/>
                 </div>
             </div>
         </section>

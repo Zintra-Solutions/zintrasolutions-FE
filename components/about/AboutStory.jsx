@@ -15,16 +15,16 @@ const AboutStory = () => {
                 {/* Top Story Split */}
                 <div className="grid grid-cols-1 lg:grid-cols-12 items-center gap-zintra-8 lg:gap-zintra-11">
                     <div className="lg:col-span-6">
-                        <h2 className="font-extrabold text-h3 sm:text-h2 lg:text-h1 tracking-tight text-zintra-ink">
+                        <h2 className="font-extrabold text-h3 sm:text-h2 lg:text-h2 tracking-tight text-zintra-ink">
                             We started Zintra to close the gap between good-looking and good for business.
                         </h2>
 
                         <div className="space-y-zintra-5 mt-zintra-6 text-body-sm sm:text-body-base text-zintra-ink-tint">
                             <p>
-                                Too many digital projects end up one of two ways: beautifully presented with nothing underneath, or solidly engineered with no care for how they feel to use.
+                                Too many digital products launch beautifully and then quietly underperform. The design team hands over, the engineers rebuild what they can, and nobody owns the result.
                             </p>
                             <p>
-                                Zintra is our answer to both. A small, senior team across design, product and engineering — focused on getting the thinking right first, then building things that hold up.
+                                Zintra brings strategy, design and technology into one team with one goal: products that perform. We agree on what success looks like before we start, and we build toward it — from first idea to measurable growth.
                             </p>
                         </div>
                     </div>
@@ -43,21 +43,21 @@ const AboutStory = () => {
                 </div>
 
                 {/* Divider */}
-                <div className="w-full h-px bg-zintra-primary/15 mt-zintra-9 sm:mt-zintra-10 mb-zintra-4 sm:mb-zintra-10" />
+                <div className="w-full h-px mt-zintra-9 sm:mt-zintra-10 mb-zintra-4 sm:mb-zintra-10" />
 
                 {/* 4 Agency Facts: Single-Column with Dividers on Mobile, 2/4 Cols on Larger Screens */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y divide-zintra-primary/15 sm:divide-y-0 sm:gap-x-zintra-6 sm:gap-y-zintra-7">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:gap-x-zintra-6 sm:gap-y-zintra-7">
                     {aboutFacts.map((fact) => (
-                        <div key={fact.label} className="py-zintra-5 sm:py-0">
-                            <p className="text-eyebrow uppercase font-semibold tracking-wider text-zintra-ink-muted mb-zintra-2">
+                        <div key={fact.label} className=" sm:py-0 border-t border-zintra-primary/15">
+                            <p className="text-eyebrow uppercase font-semibold tracking-wider text-zintra-ink-muted mb-zintra-2 pt-zintra-7">
                                 {fact.label}
                             </p>
                             {fact.highlight ? (
-                                <p className="font-display text-h2 sm:text-h1 font-extrabold text-zintra-primary">
+                                <p className="font-display text-h2 sm:text-h1 font-extrabold text-zintra-primary pb-zintra-6">
                                     {fact.value}
                                 </p>
                             ) : (
-                                <p className="text-body-sm sm:text-body-base font-medium text-zintra-ink">
+                                    <p className="text-body-sm sm:text-body-base font-medium text-zintra-ink pb-zintra-6">
                                     {fact.value}
                                 </p>
                             )}

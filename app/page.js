@@ -15,7 +15,7 @@ const Home = () => {
       <ServiceOverview />
       <SelectedWork />
       <Testimonial />
-      <Insights />
+      {/* <Insights /> */}
       <FinalCTA />
 
     </main>

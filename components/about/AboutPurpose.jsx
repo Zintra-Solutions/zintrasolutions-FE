@@ -1,6 +1,6 @@
 
 
-import { ArrowUpRight, Compass, Eye } from "lucide-react"
+import { ArrowUpRight, Compass, Eye, Target } from "lucide-react"
 import { purposeData } from "@/constants/aboutData"
 
 const AboutPurpose = () => {
@@ -10,7 +10,7 @@ const AboutPurpose = () => {
                 <div className="mb-zintra-5">
                     <p className="flex items-center gap-2.5 uppercase font-semibold text-eyebrow text-zintra-ink">
                         <span className="inline-block bg-zintra-primary w-2 h-2 rounded-full shrink-0" />
-                        What drives us
+                        Why we exist
                     </p>
                 </div>
 
@@ -19,7 +19,7 @@ const AboutPurpose = () => {
                         A clear purpose behind every project.
                     </h2>
                     <p className="text-body-base sm:text-body-lg text-zintra-ink-muted lg:max-w-md">
-                        The beliefs that guide what we take on, how we build it, and what we measure.
+                        The first conversation is about understanding where you are and what you need next.
                     </p>
                 </div>
 
@@ -30,26 +30,28 @@ const AboutPurpose = () => {
                         return (
                             <article
                                 key={item.id}
-                                className="group bg-zintra-primary-on border border-zintra-border hover:border-zintra-ink/20 rounded-zintra-6 p-zintra-6 sm:p-zintra-8 transition-colors"
+                                className="group bg-zintra-primary-on border border-zintra-primary-muted/50 hover:border-zintra-ink/20 rounded-zintra-6 p-zintra-6 sm:p-zintra-8 transition-colors"
                             >
                                 <div className="flex items-center justify-between mb-zintra-6">
                                     <span
                                         className={`inline-flex items-center justify-center w-10 h-10 rounded-zintra-4 ${isPrimary
-                                                ? "bg-zintra-primary-tint text-zintra-primary"
-                                                : "bg-zintra-secondary-tint text-zintra-secondary-hover"
+                                            ? "bg-zintra-primary-tint text-zintra-primary"
+                                            : "bg-zintra-secondary-tint text-zintra-secondary-hover"
                                             }`}
                                     >
                                         {isPrimary ? (
-                                            <Compass className="w-5 h-5" aria-hidden="true" />
+                                            <Target className="w-5 h-5" aria-hidden="true" />
+
                                         ) : (
                                             <Eye className="w-5 h-5" aria-hidden="true" />
                                         )}
                                     </span>
 
-                                    <ArrowUpRight
-                                        className="w-4 h-4 text-zintra-ink-muted group-hover:text-zintra-ink transition-colors"
-                                        aria-hidden="true"
-                                    />
+                                    <span className="text-sm text-zintra-primary ">
+                                        {item.id}
+                                    </span>
+
+                                   
                                 </div>
 
                                 <h3 className="text-h4 font-bold text-zintra-ink mb-zintra-3">

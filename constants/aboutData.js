@@ -12,30 +12,30 @@ export const aboutFacts = [
         highlight: true,
     },
     {
-        label: "What we do",
+        label: "Disciplines",
         value: "Product design, web engineering & branding",
         highlight: false,
     },
     {
-        label: "How we work",
-        value: "Senior-led, small teams, direct access",
+        label: "Who we work with",
+        value: "Startups, scale-ups and ambitious brands",
         highlight: false,
     },
 ]
 
 export const purposeData = [
     {
-        id: "mission",
+        id: "01",
         title: "Our mission",
         description:
-            "To help ambitious businesses turn ideas into well-crafted digital products, websites and brands that deliver measurable growth.",
+            "To help ambitious businesses turn ideas into digital products that perform, and to prove it with the numbers that matter to them.",
         accent: "primary",
     },
     {
-        id: "vision",
+        id: "02",
         title: "Our vision",
         description:
-            "To be the digital partner businesses call when they want things done properly — combining strategic clarity with thoughtful execution.",
+            "A world where every digital product is judged by the difference it makes for the people using it, not by how it looks in a pitch deck.",
         accent: "secondary",
     },
 ]
@@ -45,25 +45,25 @@ export const principlesData = [
         id: "01",
         title: "Outcomes over output",
         description:
-            "A feature shipped isn't the finish line. We measure our work by the results it drives.",
+            "We define what success looks like before we design anything, then build toward it.",
     },
     {
         id: "02",
         title: "Clarity at every step",
         description:
-            "No black boxes or surprise pivots. You always know what we're building and why.",
+            "Shared briefs, visible progress and plain-language updates. You always know what's next.",
     },
     {
         id: "03",
         title: "Built to last",
         description:
-            "Clean architecture and scalable design systems so your product grows without friction.",
+            "Systems, code and brands your team can maintain and grow long after handover.",
     },
     {
         id: "04",
         title: "Partners, not vendors",
         description:
-            "We challenge assumptions, bring ideas to the table, and treat your goals like our own.",
+            "We treat your KPIs like our own and stay invested in what happens after launch.",
     },
 ]
 

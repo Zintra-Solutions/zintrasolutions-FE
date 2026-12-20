@@ -51,7 +51,7 @@ const CardIllustration = ({ type }) => {
 
 const NotFoundDestinations = () => {
     return (
-        <section className="py-zintra-10 sm:py-zintra-12 lg:py-zintra-13 bg-zintra-primary-on border-t border-zintra-ink/10">
+        <section className="py-zintra-10 sm:py-zintra-12 lg:py-zintra-13 bg-zintra-primary-on border-t border-[#E2E5EC]">
             <div className="max-w-6xl mx-auto px-zintra-5 sm:px-zintra-7">
                 <div className="mb-zintra-5">
                     <p className="flex items-center gap-2.5 uppercase font-semibold text-eyebrow text-zintra-ink">
@@ -60,7 +60,7 @@ const NotFoundDestinations = () => {
                     </p>
                 </div>
 
-                <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-zintra-4 lg:gap-zintra-12 mb-zintra-8 sm:mb-zintra-10">
+                <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-zintra-4 lg:gap-zintra-12 mb-zintra-8 sm:mb-zintra-12">
                     <h2 className="font-extrabold text-h3 sm:text-h2 lg:text-h1 tracking-tight text-zintra-ink">
                         Popular places to start.
                     </h2>
@@ -74,16 +74,16 @@ const NotFoundDestinations = () => {
                         <Link
                             key={item.id}
                             href={item.href}
-                            className="group flex flex-col bg-zintra-primary-on border border-zintra-border/80 hover:border-zintra-ink/25 rounded-zintra-6 overflow-hidden transition-all duration-200 hover:shadow-sm"
+                            className="group flex flex-col bg-zintra-primary-on border border-[#E2E5EC] hover:border-zintra-ink/25 rounded-zintra-6 overflow-hidden transition-all duration-200 hover:shadow-sm"
                         >
                             <CardIllustration type={item.illustration} />
 
-                            <div className="p-zintra-6 flex-1 flex flex-col justify-between">
+                            <div className="p-zintra-6 mt-8 mb-4 flex-1 flex flex-col justify-between">
                                 <div className="flex items-center justify-between gap-3 mb-zintra-3">
-                                    <h3 className="text-h4 font-bold text-zintra-ink group-hover:text-zintra-primary transition-colors">
+                                    <h3 className="text-h4 font-semibold text-zintra-ink group-hover:text-zintra-primary transition-colors mb-4">
                                         {item.title}
                                     </h3>
-                                    <span className="inline-flex items-center justify-center px-3 py-1 rounded-full border border-zintra-border text-zintra-ink group-hover:bg-zintra-ink group-hover:text-zintra-primary-on group-hover:border-zintra-ink transition-colors shrink-0">
+                                    <span className="inline-flex items-center justify-center px-3 py-3 rounded-full border border-zintra-border text-zintra-ink group-hover:bg-zintra-ink group-hover:text-zintra-primary-on group-hover:border-zintra-ink transition-colors shrink-0">
                                         <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
                                     </span>
                                 </div>

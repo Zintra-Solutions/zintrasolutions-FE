@@ -84,7 +84,7 @@ const BookCallForm = ({
                                 type="button"
                                 onClick={() => onSelectOption("callTime", time)}
                                 aria-pressed={isSelected}
-                                className={`py-zintra-2.5 px-zintra-4 rounded-full text-body-sm font-medium transition-all duration-150 ${isSelected
+                                className={`py-zintra-3 px-zintra-4 rounded-full text-body-sm font-medium transition-all duration-150 ${isSelected
                                         ? "bg-zintra-ink text-zintra-ink-on shadow-xs"
                                         : "bg-zintra-primary-on text-zintra-ink border border-zintra-ink/25 hover:border-zintra-ink"
                                     }`}

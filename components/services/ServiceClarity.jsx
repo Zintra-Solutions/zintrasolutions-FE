@@ -15,7 +15,7 @@ const ServiceClarity = () => {
                     <h2 className="font-extrabold text-h3 sm:text-h2 lg:text-h1 tracking-tight flex-1">
                         Clarity at every step.
                     </h2>
-                    <p className="text-body-sm sm:text-body-lg flex-1 text-zintra-primary-on/70">
+                    <p className="text-body-sm sm:text-body-lg flex-1 text-zintra-primary-on/50">
                         A shared direction, visible progress and a considered handover. You always know what we&apos;re making, and why.
                     </p>
                 </div>
@@ -26,7 +26,7 @@ const ServiceClarity = () => {
                     {processData.map((process) => (
                         <div
                             key={process.id}
-                            className="flex flex-col items-start gap-2.5 py-zintra-6 sm:py-0 first:pt-zintra-6 last:pb-0"
+                            className="flex flex-col items-start gap-2.5 py-zintra-6 sm:py-0"
                         >
                             <span className="text-caption text-zintra-secondary font-semibold">
                                 {process.id}
@@ -34,10 +34,10 @@ const ServiceClarity = () => {
                             <div className="flex flex-col flex-1 h-full">
                                 <h3 className="text-h5 font-bold mb-zintra-3">{process.title}</h3>
                                 <div className="flex flex-col gap-3 sm:gap-4 flex-1">
-                                    <p className="text-body-sm sm:text-body-base text-zintra-primary-on/70">
+                                    <p className="text-body-sm sm:text-body-base text-zintra-primary-on/50">
                                         {process.description}
                                     </p>
-                                    <p className="text-body-sm sm:text-body-base text-zintra-primary-on/90 font-medium mt-auto pt-zintra-1">
+                                    <p className="text-body-sm sm:text-body-base text-zintra-primary-on/50 font-medium mt-auto pt-zintra-1">
                                         {process.outcome}
                                     </p>
                                 </div>

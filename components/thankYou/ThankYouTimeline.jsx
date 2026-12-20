@@ -3,7 +3,7 @@ import { thankYouTimelineSteps } from "@/constants/thankYouData"
 
 const ThankYouTimeline = () => {
     return (
-        <section className="py-zintra-10 sm:py-zintra-12 lg:py-zintra-13 bg-zintra-primary-on border-t border-zintra-ink/10">
+        <section className="py-zintra-10 sm:py-zintra-12 lg:py-zintra-13 bg-zintra-primary-on ">
             <div className="max-w-6xl mx-auto px-zintra-5 sm:px-zintra-7">
                 <div className="mb-zintra-5">
                     <p className="flex items-center gap-2.5 uppercase font-semibold text-eyebrow text-zintra-ink">
@@ -28,14 +28,14 @@ const ThankYouTimeline = () => {
                         const isCurrent = step.status === "current"
 
                         return (
-                            <div key={step.id} className="flex flex-col items-start">
+                            <div key={step.id} className="flex flex-col items-start gap-2">
                                 {/* Node + Horizontal Progress Line */}
                                 <div className="flex items-center w-full mb-zintra-5">
                                     <span
                                         className={`w-9 h-9 rounded-full flex items-center justify-center text-caption font-bold shrink-0 ${isDone
                                                 ? "bg-zintra-primary text-zintra-primary-on"
                                                 : isCurrent
-                                                    ? "bg-zintra-secondary text-zintra-secondary-on"
+                                                ? "bg-zintra-secondary text-zintra-primary-on"
                                                     : "bg-zintra-primary-on border border-zintra-border text-zintra-ink-muted"
                                             }`}
                                     >
@@ -48,7 +48,7 @@ const ThankYouTimeline = () => {
 
                                     <div
                                         aria-hidden="true"
-                                        className={`h-0.5 flex-1 ml-zintra-3 ${isDone ? "bg-zintra-primary" : "bg-zintra-border"
+                                        className={`h-0.5 flex-1 ${isDone ? "bg-zintra-primary" : "bg-zintra-border"
                                             }`}
                                     />
                                 </div>

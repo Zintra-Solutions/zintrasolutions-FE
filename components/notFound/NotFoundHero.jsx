@@ -18,7 +18,7 @@ const NotFoundHero = () => {
     } = useNotFoundSearch()
 
     return (
-        <section className="relative overflow-hidden bg-zintra-primary-on">
+        <section className="relative overflow-hidden bg-zintra-primary-tint/30">
             {/* Subtle Concentric Rings Background */}
             <div
                 aria-hidden="true"
@@ -49,7 +49,7 @@ const NotFoundHero = () => {
                 {/* Right Floating Location Card (Desktop) */}
                 <div
                     aria-hidden="true"
-                    className="hidden lg:flex items-center gap-3 absolute right-8 xl:right-14 top-56 rotate-12 bg-zintra-secondary-tint border border-zintra-secondary-muted/60 rounded-zintra-5 p-zintra-3.5 shadow-md text-left"
+                    className="hidden lg:flex items-center gap-3 absolute right-8 xl:right-14 top-56 rotate-12 bg-zintra-secondary-tint border border-zintra-secondary-muted/60 rounded-zintra-5 p-zintra-4 shadow-md text-left"
                 >
                     <span className="w-9 h-9 rounded-zintra-4 bg-zintra-ink text-zintra-primary-on flex items-center justify-center shrink-0">
                         <MapPin className="w-4 h-4" />
@@ -80,7 +80,7 @@ const NotFoundHero = () => {
                 </p>
 
                 {/* Headline */}
-                <h1 className="font-extrabold text-h1 sm:text-display-2 lg:text-display-1 tracking-tight text-zintra-ink max-w-3xl mt-zintra-4 sm:mt-zintra-5">
+                <h1 className="font-extrabold text-h1 sm:text-display-2 lg:text-display-2 tracking-tight text-zintra-ink max-w-3xl mt-zintra-4 sm:mt-zintra-5">
                     This page has moved on.
                     <span className="block text-zintra-primary">
                         Let&apos;s get you back on track.
@@ -97,7 +97,7 @@ const NotFoundHero = () => {
                     <form
                         onSubmit={handleSearchSubmit}
                         role="search"
-                        className="flex items-center gap-2 w-full bg-zintra-primary-on border border-zintra-border focus-within:border-zintra-primary rounded-full p-1.5 pl-zintra-5 shadow-2xs transition-colors"
+                        className="flex items-center gap-2 w-full bg-zintra-primary-on border border-[#E2E5EC] focus-within:border-zintra-primary rounded-full p-2 pl-zintra-5 mb-10 shadow-2xs transition-colors"
                     >
                         <Search
                             className="w-4 h-4 text-zintra-ink-muted shrink-0"
@@ -125,7 +125,7 @@ const NotFoundHero = () => {
                         )}
                         <button
                             type="submit"
-                            className="shrink-0 bg-zintra-primary hover:bg-zintra-primary-hover text-zintra-primary-on text-body-sm font-semibold px-zintra-6 py-zintra-2.5 rounded-full transition-colors"
+                            className="shrink-0 bg-zintra-primary hover:bg-zintra-primary-hover text-zintra-primary-on text-body-sm font-semibold px-zintra-8 py-zintra-4 rounded-full transition-colors "
                         >
                             Search
                         </button>

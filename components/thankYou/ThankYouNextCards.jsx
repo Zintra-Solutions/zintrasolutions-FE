@@ -6,7 +6,7 @@ import Button from "../ui/Button"
 
 const ThankYouNextCards = () => {
     return (
-        <section className="py-zintra-10 sm:py-zintra-12 lg:py-zintra-13 bg-zintra-primary-on border-t border-zintra-ink/10">
+        <section className="py-zintra-10 sm:py-zintra-10 lg:py-zintra-10 bg-zintra-primary-on">
             <div className="max-w-6xl mx-auto px-zintra-5 sm:px-zintra-7">
                 <div className="mb-zintra-5">
                     <p className="flex items-center gap-2.5 uppercase font-semibold text-eyebrow text-zintra-ink">
@@ -15,7 +15,7 @@ const ThankYouNextCards = () => {
                     </p>
                 </div>
 
-                <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-zintra-4 lg:gap-zintra-12 mb-zintra-8 sm:mb-zintra-10">
+                <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-zintra-4 lg:gap-zintra-12 mb-zintra-8 sm:mb-zintra-10 pb-10">
                     <h2 className="font-extrabold text-h3 sm:text-h2 lg:text-h1 tracking-tight text-zintra-ink lg:max-w-md">
                         A clear purpose behind every project.
                     </h2>
@@ -28,11 +28,11 @@ const ThankYouNextCards = () => {
                 <div className="grid grid-cols-1 lg:grid-cols-3 gap-zintra-6 sm:gap-zintra-7">
                     {/* Card 1: Dark Book Intro Call Card */}
                     <article className="bg-zintra-ink text-zintra-primary-on rounded-zintra-6 p-zintra-7 sm:p-zintra-8 flex flex-col justify-between min-h-88">
-                        <div>
+                        <div className="flex flex-col justify-between gap-3 mb-zintra-6">
                             <p className="text-[11px] uppercase tracking-wider font-bold text-zintra-secondary">
                                 Skip the back-and-forth
                             </p>
-                            <h3 className="text-h3 font-bold mt-zintra-3">
+                            <h3 className="text-h5 font-bold mt-zintra-3">
                                 Book your intro call now.
                             </h3>
                             <p className="text-body-sm text-zintra-primary-on/75 mt-zintra-3">
@@ -54,13 +54,13 @@ const ThankYouNextCards = () => {
                     </article>
 
                     {/* Card 2: Helpful Checklist Card */}
-                    <article className="bg-zintra-primary-on border border-zintra-border/80 rounded-zintra-6 p-zintra-7 sm:p-zintra-8 flex flex-col justify-between min-h-88">
+                    <article className="bg-zintra-primary-on border border-zintra-primary/10 rounded-zintra-6 p-zintra-7 sm:p-zintra-8 flex flex-col justify-between min-h-88">
                         <div>
                             <span className="inline-flex items-center justify-center w-10 h-10 rounded-zintra-4 bg-zintra-primary-tint text-zintra-primary">
                                 <CheckSquare className="w-5 h-5" aria-hidden="true" />
                             </span>
 
-                            <h3 className="text-h4 font-bold text-zintra-ink mt-zintra-6">
+                            <h3 className="text-h5 font-bold text-zintra-ink mt-zintra-6">
                                 Helpful to have ready
                             </h3>
 
@@ -85,7 +85,7 @@ const ThankYouNextCards = () => {
                     {/* Card 3: Work Preview Card */}
                     <Link
                         href="/work"
-                        className="group bg-zintra-primary-on border border-zintra-border/80 hover:border-zintra-ink/25 rounded-zintra-6 overflow-hidden flex flex-col justify-between min-h-88 transition-all duration-200 hover:shadow-sm"
+                        className="group bg-zintra-primary-on border border-zintra-primary/10 hover:border-zintra-ink/25 rounded-zintra-6 overflow-hidden flex flex-col justify-between min-h-88 transition-all duration-200 hover:shadow-sm"
                     >
                         <div className="relative w-full h-52 bg-zintra-primary overflow-hidden">
                             <Image
@@ -99,11 +99,11 @@ const ThankYouNextCards = () => {
 
                         <div className="p-zintra-6 sm:p-zintra-7 flex-1 flex flex-col justify-between">
                             <div className="flex items-center justify-between gap-3 mb-zintra-2">
-                                <h3 className="text-h4 font-bold text-zintra-ink group-hover:text-zintra-primary transition-colors">
+                                <h3 className="text-h5 font-bold text-zintra-ink group-hover:text-zintra-primary transition-colors">
                                     See what we&apos;ve built
                                 </h3>
-                                <span className="inline-flex items-center justify-center px-3 py-1 rounded-full border border-zintra-border text-zintra-ink group-hover:bg-zintra-ink group-hover:text-zintra-primary-on group-hover:border-zintra-ink transition-colors shrink-0">
-                                    <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+                                <span className="inline-flex items-center justify-center px-3 py-3 rounded-full border border-zintra-border text-zintra-ink group-hover:bg-zintra-ink group-hover:text-zintra-primary-on group-hover:border-zintra-ink transition-colors shrink-0">
+                                    <ArrowUpRight className="w-3 h-3" aria-hidden="true" />
                                 </span>
                             </div>
 

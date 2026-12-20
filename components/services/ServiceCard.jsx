@@ -36,7 +36,7 @@ const ServiceCard = ({ expertise }) => {
                     <ul className="mb-zintra-6 grid grid-cols-1 sm:grid-cols-2 text-body-sm text-zintra-ink gap-2.5">
                         {whatYouGet.map((item, index) => (
                             <li key={index} className="flex items-center gap-2">
-                                <ArrowUpRight className="w-3.5 h-3.5 text-zintra-primary shrink-0" aria-hidden="true" />
+                                <ArrowUpRight className="w-3.5 h-3.5  shrink-0" aria-hidden="true" />
                                 <span>{item}</span>
                             </li>
                         ))}

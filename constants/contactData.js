@@ -1,3 +1,7 @@
+
+import { FaInstagram, FaLinkedin, FaTiktok, FaXTwitter } from "react-icons/fa6"
+
+
 export const contactChannels = [
     {
         id: "email",
@@ -17,7 +21,7 @@ export const contactChannels = [
     },
     {
         id: "call",
-        label: "Discovery call",
+        label: "Response time",
         value: "30 minutes, video, no prep needed",
         href: null,
         icon: "video",
@@ -26,10 +30,10 @@ export const contactChannels = [
 ]
 
 export const contactSocials = [
-    { id: "linkedin", label: "LinkedIn", href: "#" },
-    { id: "instagram", label: "Instagram", href: "#" },
-    { id: "twitter", label: "X / Twitter", href: "#" },
-    { id: "tiktok", label: "TikTok", href: "#" },
+    { id: "linkedin", label: "LinkedIn", href: "https://www.linkedin.com/company/zintra-solutions/home", icon: FaLinkedin },
+    { id: "instagram", label: "Instagram", href: "https://www.instagram.com/zintrasolution", icon: FaInstagram },
+    { id: "twitter", label: "X / Twitter", href: "https://x.com/Zintra_Solution", icon: FaXTwitter },
+    { id: "tiktok", label: "TikTok", href: "https://www.tiktok.com/@zintra_solutions", icon: FaTiktok },
 ]
 
 export const serviceOptions = [

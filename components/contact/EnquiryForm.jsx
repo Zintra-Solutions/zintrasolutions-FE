@@ -10,6 +10,8 @@ import {
 } from "@/constants/contactData"
 import Button from "../ui/Button"
 
+const MAX_MESSAGE_LENGTH = 280
+
 const pillClass = (isSelected) =>
     `px-zintra-5 sm:px-zintra-6 py-zintra-3 rounded-full text-body-sm font-medium transition-all duration-150 ${isSelected
         ? "bg-zintra-ink text-zintra-ink-on shadow-xs"
@@ -25,6 +27,9 @@ const EnquiryForm = ({
     onInputChange,
     onSubmit,
 }) => {
+    const messageLength = formData.message?.length || 0
+    const isAtLimit = messageLength >= MAX_MESSAGE_LENGTH
+
     return (
         <form onSubmit={onSubmit} noValidate className="space-y-zintra-7">
             {/* 01: Services (Multi-select) */}
@@ -214,14 +219,27 @@ const EnquiryForm = ({
                         id="message"
                         name="message"
                         rows={4}
+                        maxLength={MAX_MESSAGE_LENGTH}
                         value={formData.message}
                         onChange={onInputChange}
                         placeholder="Tell us about the goal, the problem, or the metric you'd like to change."
-                        className="w-full px-zintra-4 py-zintra-3 rounded-zintra-4 border border-zintra-ink/25 bg-zintra-primary-on text-body-sm text-zintra-ink placeholder:text-zintra-ink-muted/60 focus:outline-none focus:border-zintra-primary resize-y"
+                        className="w-full px-zintra-4 py-zintra-3 rounded-zintra-4 border border-zintra-ink/25 bg-zintra-primary-on text-body-sm text-zintra-ink placeholder:text-zintra-ink-muted/60 focus:outline-none focus:border-zintra-primary resize-none"
                     />
-                    {errors.message && (
-                        <p className="text-caption text-[#d92d20] mt-1">{errors.message}</p>
-                    )}
+                    <div className="flex items-start justify-between gap-2 mt-1">
+                        <div>
+                            {errors.message && (
+                                <p className="text-caption text-[#d92d20]">{errors.message}</p>
+                            )}
+                        </div>
+                        <span
+                            className={`text-caption shrink-0 ${isAtLimit
+                                    ? "text-[#d92d20] font-medium"
+                                    : "text-zintra-ink-muted"
+                                }`}
+                        >
+                            {messageLength} / {MAX_MESSAGE_LENGTH}
+                        </span>
+                    </div>
                 </div>
             </div>
 

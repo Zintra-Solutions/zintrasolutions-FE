@@ -26,7 +26,7 @@ const AboutTeam = () => {
                 <div className="mb-zintra-5">
                     <p className="flex items-center gap-2.5 uppercase font-semibold text-eyebrow text-zintra-ink">
                         <span className="inline-block bg-zintra-primary w-2 h-2 rounded-full shrink-0" />
-                        The team
+                        Our team
                     </p>
                 </div>
 
@@ -43,7 +43,7 @@ const AboutTeam = () => {
                             size="iconOnly"
                             className="bg-zintra-primary-on"
                         >
-                            Work with us
+                            Book a call
                         </Button>
                     </div>
                 </div>
